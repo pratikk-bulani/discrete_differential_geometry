@@ -1,0 +1,112 @@
+01_DDG_Overview:
+1) Introduction to the course
+2) Curves in the plane and their discrete counterpart
+3) Tangent of a curve
+4) Normal of a curve
+5) Curvature of a plane curve
+6) 
+
+02a_DDG_Meshes:
+01) Convex set
+02) Convex hull
+03) Simplex
+04) Barycentric coordinates giving the entire simplex
+05) Simplicial Complex
+06) Face of a simplex
+07) Geometric simplicial complex
+08) Abstract simplicial complex
+09) Anatomy of a simplicial complex: closure, star and link.
+10) Oriented Simplicial Complex
+11) Relative orientation of simplices
+
+02b_DDG_Manifolds:
+01) Manifold
+02) Simplicial manifold
+03) Manifold triangle mesh
+04) Adjacency List - Topological Data Structure
+05) Incidence Matrix - Topological Data Structure
+06) Sparse Matrix Data Structure
+07) Signed Incidence Matrix - Topological Data Structure
+08) Half Edge Mesh - Topological Data Structure
+09) Half Edge - Algebraic Definition
+10) Quad Edge - Topological Data Structure
+11) Dual Complex (Dual simplex) and cell complex i.e. poincare duality
+
+03_DDG_ExteriorAlgenra:
+01) Vector Space
+02) Inner Product
+03) Span of vectors
+04) Wedge Product and its properties
+05) k-vector
+06) Hodge star and its properties
+07) Basis of vector space
+08) Basis of k-vector space
+09) Hodge star of basis k-vectors
+
+04_DDG_kForms:
+01) Vector-Covector duality
+02) Dual space and covectors (dual vectors) and their properties
+03) General covectors in Euclidean space
+04) Sharp and Flat operators
+05) k-form (dual of k-vector, measures the k-vector)
+06) Determinant with k-form
+07) k-form in coordinates
+
+05_DDG_DifferentialForms:
+01) Vector vs Vector Field
+02) Differential k-form
+03) Pointwise operations on differential k-form
+04) Basis for vector fields
+05) Basis for differential 1-form
+06) Few examples solved
+
+06_DDG_ExteriorDerivative:
+01) Exterior Derivative
+02) Gradient, divergence and curl
+03) Properties of exterior derivative
+04) Directional derivative/gradient (exterior derivative of 0-form)
+05) Wedge Product exterior derivative rule
+06) Recursive evaluation of wedge product rule with example
+07) Few examples solved
+08) Curl of gradient is 0
+09) Exterior derivative of 1-form looks like curl
+10) Exterior derivative of 0-form is the gradient (1-form) and exterior derivative of gradient (i.e. curl of gradient) is 0.
+11) Exterior derivative of hodge star of 1-form looks like divergence
+12) Codifferential operator
+13) Diagram view of exterior calculus
+14) Laplacian = divergence(grad(scalar field))
+
+07_DDG_Integration:
+01) Review of integration
+02) Review of integration of scalar function
+03) Integration of 2-form with solved example
+04) Boundary
+05) Boundary of a boundary is null set
+06) Generalized stoke theorem
+07) Divergence theorem
+08) Green's theorem
+09) Why curl of gradient is 0
+10) Review of inner product
+11) Inner product of functions
+12) Inner product of k-forms
+
+08_DDG_DiscreteDifferentialForm:
+01) Basic 1-form integration example (should have been covered in previous lecture)
+02) Discretizing the differential k-form (de Rham map)
+03) Discretizing the differential 0-form
+04) Discretizing the differential 1-form with solved example
+05) Discretizing the differential 2-form
+06) Matrix encoding of discrete differential k-form
+07) Simplicial chain
+08) Arithmetic on simplicial chains
+09) Boundary operator on simplices
+10) Boundary operator on simplicial chain
+11) Coboundary operator on simplices
+12) Simplicial cochain
+13) Simplicial cochain and discrete differential forms
+14) Whitney interpolation for 0-form
+15) Barycentric coordinates - revisited
+16) Whitney interpolation for k-form
+17) Properties of de Rham map and Whitney interpolation
+
+09_
